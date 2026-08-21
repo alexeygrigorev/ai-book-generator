@@ -139,7 +139,7 @@ def calculate_tts_cost(usage_metadata, is_batch=False, print_cost=False) -> floa
 
     return total_cost
 
-def llm(instructions, prompt, model="models/gemini-3-pro-preview"):
+def llm(instructions, prompt, model="models/gemini-3.1-pro-preview"):
     client = get_client()
     response = client.models.generate_content(
         model=model,

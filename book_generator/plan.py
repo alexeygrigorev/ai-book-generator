@@ -40,7 +40,7 @@ Please provide a comprehensive book outline including parts (if applicable), cha
 
     client = get_client()
     response = client.models.generate_content_stream(
-        model="models/gemini-3-pro-preview",
+        model="models/gemini-3.1-pro-preview",
         config=types.GenerateContentConfig(
             system_instruction=instructions,
         ),
@@ -77,7 +77,7 @@ Please provide the updated plan."""
 
     client = get_client()
     response = client.models.generate_content_stream(
-        model="models/gemini-3-pro-preview",
+        model="models/gemini-3.1-pro-preview",
         config=types.GenerateContentConfig(
             system_instruction=instructions,
         ),
@@ -106,7 +106,7 @@ def create_book_plan(prompt):
     print("Generating book plan...")
     client = get_client()
     plan_response = client.models.generate_content(
-        model="models/gemini-3-pro-preview",
+        model="models/gemini-3.1-pro-preview",
         config=types.GenerateContentConfig(
             system_instruction=planner_instructions,
             response_mime_type="application/json",
